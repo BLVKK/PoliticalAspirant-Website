@@ -1,0 +1,19 @@
+.w{display:inline-block;white-space:nowrap}
+.ch{display:inline-block;animation:.8s both;animation-delay:calc(var(--i)*.028s)}
+.t-blur{animation-name:v-blur}.t-rise{animation-name:v-rise}.t-flip{animation-name:v-flip}.t-zoom{animation-name:v-zoom}.t-slide{animation-name:v-slide}.t-drop{animation-name:v-drop;animation-timing-function:cubic-bezier(.3,1.6,.5,1)}.t-type{animation-name:v-type;animation-duration:.01s;animation-delay:calc(var(--i)*.05s)}
+@keyframes v-blur{from{opacity:0;filter:blur(12px)}}@keyframes v-rise{from{opacity:0;translate:0 .7em}}@keyframes v-flip{from{opacity:0;transform:rotateX(95deg)}}@keyframes v-zoom{from{opacity:0;scale:2.4}}@keyframes v-slide{from{opacity:0;translate:-30px 0}}@keyframes v-drop{from{opacity:0;translate:0 -1em}}@keyframes v-type{from{opacity:0}}
+[data-card=glare] :is(.priority-card,.priority-row):hover{background:radial-gradient(200px circle at var(--px) var(--py),#c5a66a55,transparent),#fff}
+[data-card=tilt] :is(.priority-card,.priority-row,.editorial-panel):hover{transform:perspective(700px) rotateX(var(--rx)) rotateY(var(--ry))}
+[data-card=lift] :is(.priority-card,.priority-row):hover{transform:translateY(-12px) scale(1.02);box-shadow:0 24px 45px #08744333}
+[data-card=border] :is(.priority-card,.priority-row):hover{border-color:transparent;background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from 90deg at var(--px) var(--py),#b5121b,#c5a66a,#087443,#b5121b) border-box}
+[data-card=flood] :is(.priority-card,.priority-row):hover{background:radial-gradient(circle at var(--px) var(--py),#d5efe1 45%,#fff 90%)}
+.fx{position:fixed;width:7px;height:7px;margin:-4px;border-radius:50%;background:var(--c);pointer-events:none;z-index:300;font-style:normal;animation:v-burst .7s ease-out both}
+.fx-sparks{width:14px;height:2px;border-radius:2px;rotate:var(--a)}
+.fx-confetti{width:6px;height:11px;border-radius:1px}
+.fx-stars{background:none;color:var(--c);font-size:15px}
+.fx-bubbles{width:12px;height:12px;background:none;border:2px solid var(--c)}
+.fx-ripple{width:20px;height:20px;margin:-10px;background:none;border:2px solid #c5a66a;animation-name:v-ripple}
+@keyframes v-burst{to{translate:var(--x) var(--y);opacity:0}}@keyframes v-ripple{to{scale:6;opacity:0}}
+.remix{position:absolute;right:14px;bottom:14px;z-index:2;padding:9px 16px;min-height:40px;border:1px solid #c5a66a;border-radius:99px;background:#080b0acc;color:#fff;cursor:pointer}
+.page-fx{position:fixed;left:0;top:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.trust-strip,.section.soft{background:transparent}
