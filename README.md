@@ -1,6 +1,6 @@
-# Gitari Muthomi — Leadership & Constituency Website
+# PoliticalAspirant-Website
 
-A responsive static website built with HTML, CSS and JavaScript.
+Leadership and constituency website for Gitari Muthomi, built with HTML, CSS and JavaScript.
 
 ## Run locally
 1. Open the `gitari-muthomi-website` folder in VS Code.
